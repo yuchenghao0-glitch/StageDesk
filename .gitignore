@@ -1,0 +1,12 @@
+*.exe
+*.dll
+*.pdb
+*.log
+*.zip
+*.user
+.vs/
+bin/
+obj/
+qa/
+preview.cmd
+qa-build.cmd
